@@ -1,0 +1,11 @@
+{
+  "name": "resumesats/proofrehearse",
+  "description": "A WordPress shortcode for practicing concise STAR interview answers.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://proofrehearse-resumesats.pages.dev/",
+  "require": {
+    "php": ">=7.4",
+    "composer/installers": "^2.0"
+  }
+}
